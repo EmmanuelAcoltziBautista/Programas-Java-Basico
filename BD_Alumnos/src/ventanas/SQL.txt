@@ -1,0 +1,7 @@
+CREATE DATABASE bd_institucion;
+CREATE TABLE alumnos(
+	ID MEDIUMINT AUTO_INCREMENT,
+	NombreAlumno CHAR(255),
+	Grupo CHAR(255),
+	PRIMARY KEY(ID)
+);

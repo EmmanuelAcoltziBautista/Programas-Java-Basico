@@ -1,0 +1,14 @@
+/home/linuxlite/NetBeansProjects/peluqueriaponi/src/main/java/com/mycompany/peluqueriaponi/percistencia/exceptions/IllegalOrphanException.java
+/home/linuxlite/NetBeansProjects/peluqueriaponi/src/main/java/com/mycompany/peluqueriaponi/logica/Controladora.java
+/home/linuxlite/NetBeansProjects/peluqueriaponi/src/main/java/com/mycompany/peluqueriaponi/logica/dueño.java
+/home/linuxlite/NetBeansProjects/peluqueriaponi/src/main/java/com/mycompany/peluqueriaponi/Peluqueriaponi.java
+/home/linuxlite/NetBeansProjects/peluqueriaponi/src/main/java/com/mycompany/peluqueriaponi/interfaz/principal.java
+/home/linuxlite/NetBeansProjects/peluqueriaponi/src/main/java/com/mycompany/peluqueriaponi/logica/mascota.java
+/home/linuxlite/NetBeansProjects/peluqueriaponi/src/main/java/com/mycompany/peluqueriaponi/percistencia/mascotaJpaController.java
+/home/linuxlite/NetBeansProjects/peluqueriaponi/src/main/java/com/mycompany/peluqueriaponi/percistencia/Controladorapercis.java
+/home/linuxlite/NetBeansProjects/peluqueriaponi/src/main/java/com/mycompany/peluqueriaponi/interfaz/modificar.java
+/home/linuxlite/NetBeansProjects/peluqueriaponi/src/main/java/com/mycompany/peluqueriaponi/percistencia/exceptions/PreexistingEntityException.java
+/home/linuxlite/NetBeansProjects/peluqueriaponi/src/main/java/com/mycompany/peluqueriaponi/percistencia/dueñoJpaController.java
+/home/linuxlite/NetBeansProjects/peluqueriaponi/src/main/java/com/mycompany/peluqueriaponi/interfaz/cargadatos.java
+/home/linuxlite/NetBeansProjects/peluqueriaponi/src/main/java/com/mycompany/peluqueriaponi/interfaz/verdatos.java
+/home/linuxlite/NetBeansProjects/peluqueriaponi/src/main/java/com/mycompany/peluqueriaponi/percistencia/exceptions/NonexistentEntityException.java

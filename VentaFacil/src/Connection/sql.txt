@@ -1,0 +1,16 @@
+/*
+Autor:Emmanuel Acoltzi Bautista
+Ubicacion:Mexico.Tlaxcala
+Fecha:19/07/2023
+correo electronico :basedeemma@gmail.com
+correo electronico personal:emmaacoltzibautista@gmail.com
+*/
+CREATE DATABASE VentaFacil;
+USE VentaFacil;
+
+CREATE TABLE Products(
+id MEDIUMINT AUTO_INCREMENT,
+Product CHAR(255),
+Value CHAR(255),
+PRIMARY KEY(id)
+);

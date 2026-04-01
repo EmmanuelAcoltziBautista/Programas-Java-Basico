@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+Main-Class: EEDT
+Created-By: Emmanuel Acoltzi Bautista
+X-COMMENT: Sistema de calculo de operaciones matematicas

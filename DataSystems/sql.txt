@@ -1,0 +1,52 @@
+CREATE DATABASE datasystem;
+
+/*
+Esta tabla es para el registro de usuarios
+*/
+
+CREATE TABLE usuarios(
+id_usuario MEDIUMINT AUTO_INCREMENT,
+nombre_usuario CHAR(255),
+email CHAR(255),
+telefono CHAR(255),
+username CHAR(255),
+password CHAR(255),
+tipo_nivel CHAR(255),
+estatus CHAR(255),
+registrado_por CHAR(255),
+PRIMARY KEY(id_usuario)
+);
+
+/*
+Esta tabla es para registrar clientes
+*/
+
+CREATE TABLE clientes(
+id_cliente MEDIUMINT AUTO_INCREMENT,
+nombre_cliente CHAR(255),
+mail_cliente CHAR(255),
+tel_cliente CHAR(255),
+dir_cliente CHAR(255),
+ultima_modificacion CHAR(255),
+PRIMARY KEY(id_cliente)
+);
+
+/*Esta tabla es para registrar equipos*/
+
+CREATE TABLE equipos(
+id_equipo MEDIUMINT AUTO_INCREMENT,
+id_cliente INT(11),
+tipo_equipo CHAR(255),
+marca CHAR(255),
+modelo CHAR(255),
+num_serie CHAR(255),
+dia_ingreso CHAR(255),
+mes_ingreso CHAR(255),
+annio_ingreso CHAR(255),
+observaciones LONGTEXT,
+estatus CHAR(255),
+ultima_modificacion CHAR(255),
+revision_tecnica_de CHAR(255),
+comentarios_tecnicos LONGTEXT,
+PRIMARY KEY(id_equipo)
+);
